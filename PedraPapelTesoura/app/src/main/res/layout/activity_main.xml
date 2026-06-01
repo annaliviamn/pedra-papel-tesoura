@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#1E1E2E">
+
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pedra, Papel e Tesoura"
+        android:textColor="#FFFFFF"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp"/>
+
+    <TextView
+        android:id="@+id/txtPlacar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Jogador: 0 | Computador: 0"
+        android:textColor="#FFD166"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp"/>
+
+    <TextView
+        android:id="@+id/txtEscolha"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Escolha sua jogada"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnPedra"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="🪨 Pedra"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#6C63FF"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnPapel"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="📄 Papel"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#00BFA6"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnTesoura"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="✂️ Tesoura"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#FF5C8A"
+        android:layout_marginBottom="30dp"/>
+
+    <TextView
+        android:id="@+id/txtComputador"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Computador escolheu:"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:layout_marginBottom="15dp"/>
+
+    <TextView
+        android:id="@+id/txtResultado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Resultado"
+        android:textColor="#FFFFFF"
+        android:textSize="30sp"
+        android:textStyle="bold"/>
+
+    <Button
+        android:id="@+id/btnReiniciar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="🔄 Reiniciar Jogo"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#FFA726"
+        android:layout_marginTop="30dp"/>
+
+</LinearLayout>
